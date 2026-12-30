@@ -1,6 +1,6 @@
 <h1 align="center">Hey, <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" alt="wave" height="40" width="40" /> I'm Sviat</h1>
 
-<p align="center"><b>Senior engineer. Mobile lead.</b><br/>React Native, React and Electron apps: from an MVP built in a month to an app used by millions.</p>
+<p align="center"><b>Senior engineer. Mobile lead.</b><br/>From an MVP built in a month to an app used by millions.<br/>I take React Native, React and Electron apps all the way: architecture, core, native modules, store release.</p>
 
 <p align="center">
   <a href="https://tymonko.com"><img src="https://img.shields.io/badge/tymonko.com-What_I%27ve_built-2f6bff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="tymonko.com" /></a>
